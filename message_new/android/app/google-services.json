@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310583208552",
+    "project_id": "message-app-bb37d",
+    "storage_bucket": "message-app-bb37d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310583208552:android:b4ad413b6ed3ffe4a029dd",
+        "android_client_info": {
+          "package_name": "at.Islem04.messageme_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNErE2etC6SVdTPe6Z7H8aWMWRivujOy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
