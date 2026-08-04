@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "touristy-3a037",
+          "appId": "1:1090569545883:android:70bab75df0ee2ef79c3e3e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "touristy-3a037",
+          "configurations": {
+            "android": "1:1090569545883:android:70bab75df0ee2ef79c3e3e",
+            "ios": "1:1090569545883:ios:8aeb0e6f915989eb9c3e3e",
+            "macos": "1:1090569545883:ios:8aeb0e6f915989eb9c3e3e",
+            "web": "1:1090569545883:web:7f3cc35cd262c0129c3e3e",
+            "windows": "1:1090569545883:web:5d37f1b104f6e2f09c3e3e"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Touristy App</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #fff;
+    }
+    .container {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      padding: 50px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.1);
+      text-align: center;
+      max-width: 450px;
+      width: 90%;
+    }
+    h1 {
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #00d4ff;
+      text-shadow: 0 0 20px rgba(0,212,255,0.3);
+    }
+    p {
+      color: #e0e0e0;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+    a.download-btn {
+      display: inline-block;
+      padding: 16px 35px;
+      background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+      color: #000;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 50px;
+      transition: all 0.3s;
+      box-shadow: 0 5px 20px rgba(0,212,255,0.4);
+    }
+    a.download-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(0,212,255,0.6);
+    }
+    .instructions {
+      margin-top: 35px;
+      font-size: 13px;
+      color: #a0a0a0;
+      text-align: right;
+    }
+    .instructions p {
+      color: #00d4ff;
+      margin-bottom: 10px;
+    }
+    .instructions ul {
+      list-style: none;
+      padding: 0;
+    }
+    .instructions li {
+      margin: 8px 0;
+      padding-right: 20px;
+    }
+    .logo {
+      position: absolute;
+      top: 20px;
+      left: -15px;
+      animation: float 3s ease-in-out infinite;
+    }
+    .logo1 {
+      position: absolute;
+      top: 20px;
+      right: -15px;
+      animation: float 3s ease-in-out infinite;
+      animation-delay: 1.5s;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-3px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+      <img src="8_may_university.png" alt="Touristy App Icon" class="logo" width="28%" >
+      <img src="8_may_university.png" alt="Touristy App Icon" class="logo1" width="28%" >
+    <h1>⬇️ تحميل تطبيقنا</h1>
+    <p>احصل على أحدث نسخة من التطبيق الآن بضغطة زر واحدة</p>
+    <a class="download-btn" href="https://drive.google.com/uc?export=download&id=1yNNc5Myty9P80CSvG9Wospbn3ukifVzy" download="Touristy App">تحميل التطبيق</a>
+
+    <div class="instructions">
+      <p><strong>📱 تعليمات التثبيت:</strong></p>
+      <ul>
+        <li>✓ بعد التحميل، قد تحتاج لتفعيل خيار "تثبيت التطبيقات من مصادر غير معروفة"</li>
+        <li>✓افتح صفحة الويب في متصفح الجوال</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

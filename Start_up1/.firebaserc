@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "touristy-3a037",
+    "firebase firestore:export gs://com.touristy.journey_application/backup": "touristy-3a037",
+    "prod": "touristy-3a037"
+  },
+  "targets": {},
+  "etags": {}
+}
